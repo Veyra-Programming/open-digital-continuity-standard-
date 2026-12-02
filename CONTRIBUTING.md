@@ -1,6 +1,6 @@
-# Contributing to the Open Digital Continuity Standard (ODCS)
+# Contributing to the Veyra Continuity Standard (VCS)
 
-Thank you for your interest in contributing to ODCS! As an open standard initiative, we welcome contributions across technical specifications, reference implementations, educational material, architecture reviews, and translation.
+Thank you for your interest in contributing to VCS! As an open standard initiative, we welcome contributions across technical specifications, reference implementations, educational material, architecture reviews, and translation.
 
 > **Looking to join as a Volunteer Software Developer or Contributor?**  
 > Read [VOLUNTEERS.md](VOLUNTEERS.md) for open roles and apply via our [Volunteer Application Template](.github/ISSUE_TEMPLATE/volunteer_application.yml).
@@ -9,7 +9,7 @@ Thank you for your interest in contributing to ODCS! As an open standard initiat
 
 ## 🏛️ How the Standard Evolves: The RFC Process
 
-ODCS technical specifications evolve through a structured **Request for Comments (RFC)** lifecycle:
+VCS technical specifications evolve through a structured **Request for Comments (RFC)** lifecycle:
 
 1. **Stage 0: Concept / Idea** — Discussed in GitHub Discussions or Working Group syncs.
 2. **Stage 1: Working Draft (WD)** — A formal PR proposing an amendment or addition in `/model` or `/docs`.

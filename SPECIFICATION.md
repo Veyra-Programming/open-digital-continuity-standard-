@@ -1,8 +1,8 @@
-# Open Digital Continuity Standard (ODCS)
+# Veyra Continuity Standard (VCS)
 
 ## Technical Specification
 
-**Document ID:** ODCS-SPEC-001  
+**Document ID:** VCS-SPEC-001  
 **Specification Version:** 0.1.0-draft  
 **Status:** Experimental Draft  
 **Repository:** `open-digital-continuity-standard`  
@@ -14,13 +14,13 @@
 
 ## 1. Abstract
 
-The Open Digital Continuity Standard (ODCS) defines a proposed framework for specifying and evaluating the behavior of digital applications during network interruptions and subsequent recovery.
+The Veyra Continuity Standard (VCS) defines a proposed framework for specifying and evaluating the behavior of digital applications during network interruptions and subsequent recovery.
 
-ODCS addresses application-level continuity, including offline functionality, local data preservation, operation tracking, synchronization, conflict resolution, and recovery after interrupted operations.
+VCS addresses application-level continuity, including offline functionality, local data preservation, operation tracking, synchronization, conflict resolution, and recovery after interrupted operations.
 
 The specification establishes common terminology, capability declarations, behavioral requirements, security considerations, and a proposed conformance framework.
 
-ODCS is intended to be technology-neutral. Implementations may use different programming languages, databases, network protocols, storage systems, and deployment architectures.
+VCS is intended to be technology-neutral. Implementations may use different programming languages, databases, network protocols, storage systems, and deployment architectures.
 
 This document represents an experimental specification. Its requirements and capability model are subject to technical review, implementation feedback, and revision.
 
@@ -28,7 +28,7 @@ This document represents an experimental specification. Its requirements and cap
 
 This document is a preliminary technical specification for public review.
 
-The document does not establish that ODCS has been approved by a formal standards body, adopted by independent organizations, or implemented by production systems.
+The document does not establish that VCS has been approved by a formal standards body, adopted by independent organizations, or implemented by production systems.
 
 The following status distinctions apply:
 
@@ -48,13 +48,13 @@ The key words **MUST**, **MUST NOT**, **REQUIRED**, **SHOULD**, **SHOULD NOT**, 
 
 These terms apply only where they appear in normative requirements. Informative examples, architecture illustrations, and explanatory text do not create additional normative obligations.
 
-Each normative requirement has a unique identifier in the form `ODCS-AREA-NNN`. Requirement identifiers MUST remain stable across editorial changes where practical. Retired identifiers SHOULD NOT be reused.
+Each normative requirement has a unique identifier in the form `VCS-AREA-NNN`. Requirement identifiers MUST remain stable across editorial changes where practical. Retired identifiers SHOULD NOT be reused.
 
 ## 4. Scope
 
 ### 4.1 In Scope
 
-ODCS defines requirements and guidance for:
+VCS defines requirements and guidance for:
 
 1. Offline capability declarations.
 2. Local preservation of supported user changes.
@@ -69,7 +69,7 @@ ODCS defines requirements and guidance for:
 
 ### 4.2 Out of Scope
 
-ODCS does not define:
+VCS does not define:
 
 - A replacement for Internet or transport protocols.
 - A mandatory database engine or storage format.
@@ -127,7 +127,7 @@ Offline storage and synchronization MUST be designed with appropriate access con
 
 **Continuity capability:** A documented behavior that an implementation supports under defined conditions.
 
-**Conformance:** Demonstrated satisfaction of the applicable normative requirements of a specified ODCS version.
+**Conformance:** Demonstrated satisfaction of the applicable normative requirements of a specified VCS version.
 
 **Durability:** The degree to which data remains preserved under the explicitly stated failure model and storage guarantees.
 
@@ -174,209 +174,209 @@ An implementation MUST NOT equate a locally persisted operation with a remotely 
 
 ### 8.1 Capability Declaration
 
-**ODCS-CAP-001 — Capability Documentation**
+**VCS-CAP-001 — Capability Documentation**
 
-An implementation claiming support for an ODCS continuity capability MUST document the relevant supported operations and their limitations.
+An implementation claiming support for an VCS continuity capability MUST document the relevant supported operations and their limitations.
 
-**ODCS-CAP-002 — Offline Boundaries**
+**VCS-CAP-002 — Offline Boundaries**
 
 The implementation MUST identify operations that require network connectivity and distinguish them from supported offline operations.
 
-**ODCS-CAP-003 — Failure Conditions**
+**VCS-CAP-003 — Failure Conditions**
 
 The implementation SHOULD document the network, storage, application, and remote-service failures covered by its continuity guarantees.
 
-**ODCS-CAP-004 — Version Identification**
+**VCS-CAP-004 — Version Identification**
 
-An implementation claiming conformance MUST identify the exact ODCS specification version against which it has been assessed.
+An implementation claiming conformance MUST identify the exact VCS specification version against which it has been assessed.
 
 ### 8.2 Local Persistence and Data Integrity
 
-**ODCS-DATA-001 — Persistence Semantics**
+**VCS-DATA-001 — Persistence Semantics**
 
 An implementation MUST define what its local saved or persisted status means.
 
-**ODCS-DATA-002 — Honest Acknowledgement**
+**VCS-DATA-002 — Honest Acknowledgement**
 
 An implementation MUST NOT indicate that data has been durably saved when the declared persistence guarantee has not been satisfied.
 
-**ODCS-DATA-003 — Interrupted Writes**
+**VCS-DATA-003 — Interrupted Writes**
 
 An implementation SHOULD use appropriate transactional or equivalent safeguards to prevent interrupted writes from producing invalid application state.
 
-**ODCS-DATA-004 — Capacity Limits**
+**VCS-DATA-004 — Capacity Limits**
 
 An implementation SHOULD define its behavior when local storage is full, unavailable, or unable to satisfy a requested write.
 
-**ODCS-DATA-005 — Preservation Boundaries**
+**VCS-DATA-005 — Preservation Boundaries**
 
 The implementation MUST document which data classes and operation types are covered by its preservation guarantees.
 
-**ODCS-DATA-006 — Retention and Deletion**
+**VCS-DATA-006 — Retention and Deletion**
 
 The implementation MUST define the conditions under which locally retained pending data may be deleted, expired, or discarded.
 
 ### 8.3 Operation Tracking
 
-**ODCS-OPS-001 — Operation Identity**
+**VCS-OPS-001 — Operation Identity**
 
 An implementation SHOULD assign a stable identifier to each operation that requires tracking across retries or synchronization attempts.
 
-**ODCS-OPS-002 — Outcome Distinction**
+**VCS-OPS-002 — Outcome Distinction**
 
 An implementation MUST distinguish locally recorded work from remotely confirmed completion whenever those outcomes have different meanings.
 
-**ODCS-OPS-003 — Interrupted Operations**
+**VCS-OPS-003 — Interrupted Operations**
 
 The implementation SHOULD provide a mechanism to identify operations whose final outcomes remain unknown after interruption.
 
-**ODCS-OPS-004 — Retry Policy**
+**VCS-OPS-004 — Retry Policy**
 
 An implementation MUST document its retry behavior for operations that may be repeated.
 
-**ODCS-OPS-005 — Duplicate Effects**
+**VCS-OPS-005 — Duplicate Effects**
 
 Where repeated submission could cause duplicate effects, the implementation MUST use an appropriate duplicate-prevention, idempotency, or reconciliation mechanism, or explicitly expose the residual risk.
 
 ### 8.4 Synchronization
 
-**ODCS-SYNC-001 — Pending Change Identification**
+**VCS-SYNC-001 — Pending Change Identification**
 
 An implementation supporting deferred synchronization MUST provide a means to identify pending changes.
 
-**ODCS-SYNC-002 — Synchronization Outcome**
+**VCS-SYNC-002 — Synchronization Outcome**
 
 The implementation MUST distinguish successful synchronization from pending, rejected, failed, and unresolved operations where those outcomes are applicable.
 
-**ODCS-SYNC-003 — Interrupted Synchronization**
+**VCS-SYNC-003 — Interrupted Synchronization**
 
 The implementation SHOULD be able to resume or safely restart interrupted synchronization without silently losing acknowledged local changes.
 
-**ODCS-SYNC-004 — Ordering Requirements**
+**VCS-SYNC-004 — Ordering Requirements**
 
 Where operation order affects correctness, the implementation MUST document and enforce the required ordering or reconciliation rules.
 
-**ODCS-SYNC-005 — Acknowledgement Semantics**
+**VCS-SYNC-005 — Acknowledgement Semantics**
 
 The implementation MUST define what constitutes acknowledgement by a remote system and MUST NOT treat transport delivery alone as proof of successful application-level processing.
 
-**ODCS-SYNC-006 — Authorization Changes**
+**VCS-SYNC-006 — Authorization Changes**
 
 The implementation MUST handle authorization failures during synchronization according to a documented security policy. It MUST NOT bypass authorization to complete a pending operation.
 
 ### 8.5 Conflict Management
 
-**ODCS-CON-001 — Conflict Detection**
+**VCS-CON-001 — Conflict Detection**
 
 An implementation that supports concurrent changes MUST define the conditions under which a conflict is detected.
 
-**ODCS-CON-002 — Conflict Visibility**
+**VCS-CON-002 — Conflict Visibility**
 
 A detected conflict that cannot be resolved safely using the declared policy MUST remain identifiable until it is resolved or explicitly handled under a documented policy.
 
-**ODCS-CON-003 — Resolution Policy**
+**VCS-CON-003 — Resolution Policy**
 
 The implementation MUST document its conflict-resolution strategy, including any automatic merge, rejection, version comparison, or user intervention behavior.
 
-**ODCS-CON-004 — Data Preservation**
+**VCS-CON-004 — Data Preservation**
 
 Conflict handling MUST NOT silently discard a change that the implementation has promised to preserve.
 
-**ODCS-CON-005 — Resolution Outcome**
+**VCS-CON-005 — Resolution Outcome**
 
 The implementation MUST make the outcome of conflict resolution observable to the components or users responsible for the affected data.
 
 ### 8.6 Recovery
 
-**ODCS-REC-001 — Recovery Triggers**
+**VCS-REC-001 — Recovery Triggers**
 
 The implementation SHOULD define which events initiate recovery, including reconnection, restart, or detection of incomplete operations.
 
-**ODCS-REC-002 — Recovery Progress**
+**VCS-REC-002 — Recovery Progress**
 
 Where recovery may take a meaningful amount of time, the implementation SHOULD expose a status that distinguishes ongoing recovery from completed recovery.
 
-**ODCS-REC-003 — Uncertain Outcomes**
+**VCS-REC-003 — Uncertain Outcomes**
 
 When the result of an interrupted remote operation cannot be determined, the implementation MUST NOT report confirmed success without sufficient evidence.
 
-**ODCS-REC-004 — Recovery Failure**
+**VCS-REC-004 — Recovery Failure**
 
 The implementation MUST define how unrecoverable or repeatedly failing operations are surfaced and handled.
 
-**ODCS-REC-005 — Bounded Recovery Behavior**
+**VCS-REC-005 — Bounded Recovery Behavior**
 
 The implementation SHOULD define appropriate retry limits, backoff behavior, or manual intervention procedures to avoid uncontrolled retry loops.
 
 ### 8.7 User Communication
 
-**ODCS-UX-001 — Status Accuracy**
+**VCS-UX-001 — Status Accuracy**
 
 User-facing status indicators MUST accurately represent the operation state they claim to communicate.
 
-**ODCS-UX-002 — Pending Work**
+**VCS-UX-002 — Pending Work**
 
 When users can reasonably take action on pending work, the application SHOULD provide a way to identify that work.
 
-**ODCS-UX-003 — Conflict Communication**
+**VCS-UX-003 — Conflict Communication**
 
 When user intervention is required to resolve a conflict, the application SHOULD explain the conflict and the available resolution options.
 
-**ODCS-UX-004 — Limitation Disclosure**
+**VCS-UX-004 — Limitation Disclosure**
 
 The implementation SHOULD communicate limitations that materially affect the user's ability to complete an operation offline.
 
 ### 8.8 Security and Privacy
 
-**ODCS-SEC-001 — Threat Assessment**
+**VCS-SEC-001 — Threat Assessment**
 
 Implementations MUST assess security risks relevant to their local storage, synchronization, authorization, and recovery design.
 
-**ODCS-SEC-002 — Access Control**
+**VCS-SEC-002 — Access Control**
 
 Locally retained data MUST be protected using controls appropriate to its sensitivity and the application's threat model.
 
-**ODCS-SEC-003 — Transport Security**
+**VCS-SEC-003 — Transport Security**
 
 Network communication MUST use appropriate security protections for the applicable protocol and deployment environment.
 
-**ODCS-SEC-004 — Authorization Enforcement**
+**VCS-SEC-004 — Authorization Enforcement**
 
 An operation MUST be subject to the authorization requirements applicable when it is executed. Previously queued work MUST NOT bypass revoked permissions.
 
-**ODCS-SEC-005 — Sensitive Data Minimization**
+**VCS-SEC-005 — Sensitive Data Minimization**
 
 Implementations SHOULD avoid retaining sensitive data locally when it is not needed to support declared functionality.
 
-**ODCS-SEC-006 — Audit Data**
+**VCS-SEC-006 — Audit Data**
 
 Audit records SHOULD avoid unnecessary sensitive information and MUST be protected according to their sensitivity and purpose.
 
-**ODCS-SEC-007 — Threat Model Documentation**
+**VCS-SEC-007 — Threat Model Documentation**
 
 An implementation claiming conformance MUST document material security assumptions and limitations relevant to the continuity capabilities it claims.
 
 ### 8.9 Observability and Testing
 
-**ODCS-OBS-001 — Failure Visibility**
+**VCS-OBS-001 — Failure Visibility**
 
 Implementations SHOULD provide a means to identify failed or unresolved continuity operations.
 
-**ODCS-OBS-002 — Testability**
+**VCS-OBS-002 — Testability**
 
 Each claimed mandatory capability MUST be assessable through documented test procedures, inspection, or other appropriate verification methods.
 
-**ODCS-OBS-003 — Reproducibility**
+**VCS-OBS-003 — Reproducibility**
 
 Conformance test documentation MUST identify the relevant preconditions, actions, and expected results.
 
-**ODCS-OBS-004 — Evidence**
+**VCS-OBS-004 — Evidence**
 
 A conformance report MUST identify the tested implementation version, specification version, test environment, and known limitations.
 
 ## 9. Synchronization Semantics
 
-Synchronization is an application-level process. ODCS does not assume that every system has a single authoritative database or that all operations can be merged automatically.
+Synchronization is an application-level process. VCS does not assume that every system has a single authoritative database or that all operations can be merged automatically.
 
 An implementation SHOULD document:
 
@@ -408,7 +408,7 @@ Implementations should evaluate:
 9. Data retention after logout or account removal.
 10. The consequences of reconciling changes created under different authorization states.
 
-The appropriate controls depend on the application, threat model, data sensitivity, and deployment environment. Conformance to ODCS does not by itself establish overall system security.
+The appropriate controls depend on the application, threat model, data sensitivity, and deployment environment. Conformance to VCS does not by itself establish overall system security.
 
 ## 11. Privacy Considerations
 
@@ -437,7 +437,7 @@ A future conformance report SHOULD include:
 | Field | Description |
 |---|---|
 | Implementation | Name and version of the system tested. |
-| Specification | Exact ODCS version evaluated. |
+| Specification | Exact VCS version evaluated. |
 | Capability profile | Declared continuity capabilities. |
 | Test environment | Relevant platform, storage, and network conditions. |
 | Results | Passed, failed, or not applicable for each test. |
@@ -448,7 +448,7 @@ A successful test suite cannot prove the absence of every possible failure. Conf
 
 ## 13. Versioning and Compatibility
 
-ODCS intends to use explicit specification version identifiers.
+VCS intends to use explicit specification version identifiers.
 
 During the draft phase, changes may modify requirements, terminology, and proposed capability definitions.
 
@@ -472,7 +472,7 @@ The following issues require further research and review:
 
 1. What measurable criteria should define the proposed continuity capability levels?
 2. Which existing standards and technologies already satisfy the proposed requirements?
-3. Should ODCS define a machine-readable capability declaration format?
+3. Should VCS define a machine-readable capability declaration format?
 4. What is the appropriate minimum operation lifecycle?
 5. How should implementations report unknown remote outcomes?
 6. Which conflict-resolution scenarios should be mandatory in conformance testing?
@@ -485,7 +485,7 @@ These questions should be resolved through documented proposals, implementation 
 
 ## 15. References and Prior Art
 
-The following resources are relevant to further research. They are not endorsements of ODCS.
+The following resources are relevant to further research. They are not endorsements of VCS.
 
 - RFC 9110 — HTTP Semantics: https://www.rfc-editor.org/rfc/rfc9110
 - RFC 9111 — HTTP Caching: https://www.rfc-editor.org/rfc/rfc9111
@@ -512,5 +512,5 @@ This version is a starting point for review, not a final or approved standard.
 
 ---
 
-**End of Specification — ODCS 0.1.0-draft**
+**End of Specification — VCS 0.1.0-draft**
 

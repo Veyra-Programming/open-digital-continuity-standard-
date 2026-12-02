@@ -1,5 +1,5 @@
-# ODCS Layer 3 Specification: Runtime & Environmental Adaptation
-## Specification Document: ODCS-SPEC-004 | Version: 1.0.0-DRAFT
+# VCS Layer 3 Specification: Runtime & Environmental Adaptation
+## Specification Document: VCS-SPEC-004 | Version: 1.0.0-DRAFT
 **Layer:** Layer 3 (Runtime & Context Adaptation)  
 **Parent Document:** [ODC-MODEL.md](./ODC-MODEL.md)  
 **Status:** Working Draft
@@ -8,7 +8,7 @@
 
 ## 1. Overview and Purpose
 
-Layer 3 (L3) serves as the autonomic nervous system of an ODCS implementation. Its fundamental invariant is:
+Layer 3 (L3) serves as the autonomic nervous system of an VCS implementation. Its fundamental invariant is:
 
 > **The Adaptive Execution Invariant:** *The system shall continuously observe its physical runtime environment and dynamically scale its execution policies, preventing hard failure states, battery exhaustion, network congestion, and unthrottled retry storms.*
 
@@ -22,7 +22,7 @@ Layer 3 continuously classifies the operational context into one of five standar
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                   ODCS OPERATIONAL PROFILES                 │
+│                   VCS OPERATIONAL PROFILES                 │
 ├─────────────────────────────────────────────────────────────┤
 │  MODE 1: OPTIMAL_ONLINE                                     │
 │  - RTT < 150ms, Packet Loss < 1%, Unmetered Bandwidth       │
@@ -52,7 +52,7 @@ Layer 3 continuously classifies the operational context into one of five standar
 
 ### 3.1 Multi-Tiered Telemetry Probing
 1. Implementations **MUST NOT** rely exclusively on OS-level events (such as `window.addEventListener('online')`), as these frequently return false positives behind captive portals, dead Wi-Fi routers, or firewalled gateways.
-2. Layer 3 **MUST** perform active, non-blocking telemetry heartbeats (e.g. lightweight HTTP `HEAD` / `204 No Content` pings to an ODCS health probe) combined with passive telemetry (monitoring real application request success/latency).
+2. Layer 3 **MUST** perform active, non-blocking telemetry heartbeats (e.g. lightweight HTTP `HEAD` / `204 No Content` pings to an VCS health probe) combined with passive telemetry (monitoring real application request success/latency).
 
 ### 3.2 Adaptive Exponential Backoff with Decorrelated Jitter
 When synchronization attempts fail, Layer 3 **SHALL** compute retry delays according to the Full Jitter algorithm:

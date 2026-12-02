@@ -1,8 +1,8 @@
-# Open Digital Continuity Standard (ODCS)
+# Veyra Continuity Standard (VCS)
 
 ## Scope and Applicability
 
-**Document ID:** ODCS-SCOPE-001  
+**Document ID:** VCS-SCOPE-001  
 **Version:** 0.1.0-draft  
 **Status:** Experimental Draft  
 **Parent Specification:** `SPECIFICATION.md`  
@@ -12,9 +12,9 @@
 
 ## 1. Purpose
 
-This document defines the scope, applicability, boundaries, and intended outcomes of the Open Digital Continuity Standard (ODCS).
+This document defines the scope, applicability, boundaries, and intended outcomes of the Veyra Continuity Standard (VCS).
 
-ODCS is a proposed, vendor-neutral technical standard initiative intended to establish consistent expectations for how digital applications preserve supported work, manage interrupted operations, synchronize changes, resolve conflicts, and recover from connectivity failures.
+VCS is a proposed, vendor-neutral technical standard initiative intended to establish consistent expectations for how digital applications preserve supported work, manage interrupted operations, synchronize changes, resolve conflicts, and recover from connectivity failures.
 
 This document exists to prevent scope ambiguity, establish a shared understanding among contributors, and provide a basis for evaluating proposed additions to the specification.
 
@@ -37,13 +37,13 @@ When network connectivity is unreliable or unavailable, applications may experie
 
 These problems are often addressed through application-specific solutions with different terminology, assumptions, and verification methods.
 
-ODCS proposes investigating whether a shared set of technology-neutral requirements can improve the consistency, transparency, and testability of digital continuity behavior across different applications.
+VCS proposes investigating whether a shared set of technology-neutral requirements can improve the consistency, transparency, and testability of digital continuity behavior across different applications.
 
 The existence and extent of any standardization gap must be established through a review of existing technologies and standards.
 
 ## 3. Primary Objective
 
-The primary objective of ODCS is to define a testable framework for digital application continuity under specified network and service failure conditions.
+The primary objective of VCS is to define a testable framework for digital application continuity under specified network and service failure conditions.
 
 The specification aims to establish:
 
@@ -58,11 +58,11 @@ The specification aims to establish:
 9. Security and privacy considerations.
 10. Reproducible conformance assessment.
 
-ODCS does not assume that all applications can or should operate entirely offline.
+VCS does not assume that all applications can or should operate entirely offline.
 
 ## 4. Target Audience
 
-ODCS is intended for the following audiences.
+VCS is intended for the following audiences.
 
 ### 4.1 Application Developers
 
@@ -94,7 +94,7 @@ Individuals and organizations interested in reviewing, challenging, implementing
 
 ## 5. Functional Scope
 
-ODCS initially focuses on eight functional areas.
+VCS initially focuses on eight functional areas.
 
 ### 5.1 Offline Capability
 
@@ -241,7 +241,7 @@ Out of scope:
 
 ## 6. Non-Functional Scope
 
-ODCS may address the following cross-cutting concerns when they directly affect continuity:
+VCS may address the following cross-cutting concerns when they directly affect continuity:
 
 - Reliability.
 - Data integrity.
@@ -256,7 +256,7 @@ ODCS may address the following cross-cutting concerns when they directly affect 
 
 Performance and resource requirements must be measurable before being introduced as mandatory requirements.
 
-ODCS will not establish arbitrary performance targets without a documented use case, measurement methodology, and technical justification.
+VCS will not establish arbitrary performance targets without a documented use case, measurement methodology, and technical justification.
 
 ## 7. Supported Application Categories
 
@@ -290,7 +290,7 @@ Applications used in environments where connectivity is intermittent, expensive,
 
 Systems with multiple clients or nodes that must reconcile changes and communicate operation outcomes.
 
-These categories are potential application areas. Inclusion does not imply that ODCS has been validated for every system within them.
+These categories are potential application areas. Inclusion does not imply that VCS has been validated for every system within them.
 
 ## 8. Explicit Exclusions
 
@@ -298,35 +298,35 @@ The following topics are outside the initial scope unless an approved proposal e
 
 ### 8.1 General Networking
 
-ODCS will not create a new transport protocol or replace established networking standards.
+VCS will not create a new transport protocol or replace established networking standards.
 
 ### 8.2 Programming Languages
 
-ODCS will not prescribe a programming language, compiler, runtime, or development framework.
+VCS will not prescribe a programming language, compiler, runtime, or development framework.
 
 ### 8.3 Database Implementations
 
-ODCS will not define a mandatory database engine, schema, storage engine, or database query language.
+VCS will not define a mandatory database engine, schema, storage engine, or database query language.
 
 ### 8.4 Cloud Infrastructure
 
-ODCS will not require a specific cloud provider, hosting platform, container system, or deployment model.
+VCS will not require a specific cloud provider, hosting platform, container system, or deployment model.
 
 ### 8.5 Universal Distributed Consensus
 
-ODCS will not attempt to standardize every distributed consensus, replication, or coordination problem.
+VCS will not attempt to standardize every distributed consensus, replication, or coordination problem.
 
 ### 8.6 Business-Specific Workflows
 
-ODCS will not prescribe domain-specific business rules for healthcare, banking, education, government, or other sectors.
+VCS will not prescribe domain-specific business rules for healthcare, banking, education, government, or other sectors.
 
 ### 8.7 Legal and Regulatory Certification
 
-ODCS will not claim to replace applicable legal obligations, regulatory approvals, or industry-specific certification schemes.
+VCS will not claim to replace applicable legal obligations, regulatory approvals, or industry-specific certification schemes.
 
 ### 8.8 Universal Availability Guarantees
 
-ODCS will not promise uninterrupted operation under every possible failure condition.
+VCS will not promise uninterrupted operation under every possible failure condition.
 
 ## 9. Assumptions and Constraints
 
@@ -347,7 +347,7 @@ Implementations remain responsible for identifying additional assumptions specif
 
 ## 10. Relationship to Existing Standards
 
-ODCS must be developed with consideration for existing protocols, platform specifications, and reliability practices.
+VCS must be developed with consideration for existing protocols, platform specifications, and reliability practices.
 
 The project should review relevant work in:
 
@@ -360,7 +360,7 @@ The project should review relevant work in:
 - Observability and diagnostic conventions.
 - Security and privacy engineering.
 
-ODCS should complement existing work wherever possible.
+VCS should complement existing work wherever possible.
 
 A proposed requirement should not be introduced merely to rename an established mechanism. Contributors should identify the interoperability or verification gap that the requirement is intended to address.
 
@@ -447,7 +447,7 @@ Until formal governance and release criteria are established, this document MUST
 
 ### Version 0.1.0-draft
 
-- Defined the purpose and intended applicability of ODCS.
+- Defined the purpose and intended applicability of VCS.
 - Established the initial functional and non-functional scope.
 - Identified target audiences and candidate application categories.
 - Documented exclusions, assumptions, and constraints.
@@ -456,5 +456,5 @@ Until formal governance and release criteria are established, this document MUST
 
 ---
 
-**End of Document — ODCS-SCOPE-001**
+**End of Document — VCS-SCOPE-001**
 

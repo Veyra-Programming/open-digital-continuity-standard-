@@ -1,6 +1,6 @@
-# Haven (Heaven Language) Changelog
+# EG (Heaven Language) Changelog
 
-Release history for **Haven**, the general-purpose, natural-English programming language.
+Release history for **EG**, the general-purpose, natural-English programming language.
 
 ---
 

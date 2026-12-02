@@ -1,6 +1,6 @@
-# 📜 ODCS Release Notes: v2.1.0 Developer Platform & ODCS-2.0.0 GA
-### ODCS Developer Platform 2.0 + Haven v4.0 + Python & npm SDKs
-**Release Version:** ODCS v2.1.0 (Platform 2.0 + Haven v4.0)  
+# 📜 VCS Release Notes: v2.1.0 Developer Platform & VCS-2.0.0 GA
+### VCS Developer Platform 2.0 + EG v4.0 + Python & npm SDKs
+**Release Version:** VCS v2.1.0 (Platform 2.0 + EG v4.0)  
 **Official Portal:** [https://odcs.in/](https://odcs.in/) · **API Server:** [https://server.odcs.in](https://server.odcs.in/healthz)  
 **Python SDK:** `pip install odcs-sdk` · **npm SDK:** `npm install @veyra-organization-/odcs-sdk`  
 **Volunteer Hiring:** [VOLUNTEERS.md](VOLUNTEERS.md)
@@ -9,17 +9,17 @@
 - **Developer Platform 2.0 (`odcs.in`)**: Scoped `odcs_live_` / `odcs_test_` API keys (HMAC-SHA256 hashed), Application CRUD, Analytics, API Playground, Admin Console, Support Queue, 3-OS Package Vault, and Dedicated Mail Server IP UI.
 - **AES-256-GCM Continuity Encryption & Offline WAL**: Authenticated encryption (`/api/v1/continuity/encrypt`, `/decrypt`) and chained SHA-256 offline Write-Ahead Ledger (`/api/v1/continuity/offline/checkpoint`, `/verify`).
 - **Human-Governed AI Moderation**: Enforces human-only blocking decisions across all automated/AI moderation proposals (`/dev/governance`).
-- **Haven v4.0**: Design-by-Contract (`require`, `ensure`, `invariant`), deterministic state machines, reactive signals, circuit breakers, rolling-window anomaly detection, vector math, schema validation, and `MerkleStore`.
+- **EG v4.0**: Design-by-Contract (`require`, `ensure`, `invariant`), deterministic state machines, reactive signals, circuit breakers, rolling-window anomaly detection, vector math, schema validation, and `MerkleStore`.
 - **Official Python & npm SDKs**: Zero-dependency `OdcsClient` in both Python (`odcs-sdk`) and TypeScript/ESM (`@veyra-organization-/odcs-sdk`).
 - **Telegram Bot (`odcs-assistant`)**: Concurrent updates, step-by-step `/register` form with dashboard sign-in token, `/login_token`, `/status`, `/releases`, `/curl`, `/seal`, `/donate` (Telegram Stars), `/mute` / `/lockchat`, and `/poster`.
 
 ---
 
-## Milestone 1 & ODCS-2.0.0 GA
-### The Sovereign Dual-Engine Release (Star Language v1.2.0 GA + Haven Language v2.0)
-**Release Version:** ODCS-2.0.0 General Availability (GA)  
+## Milestone 1 & VCS-2.0.0 GA
+### The Sovereign Dual-Engine Release (Star Language v1.2.0 GA + EG Programming Language v2.0)
+**Release Version:** VCS-2.0.0 General Availability (GA)  
 **Release Tag:** `v2.0.0-ga`  
-**Standard Authority:** ODCS Standards Foundation  
+**Standard Authority:** VCS Standards Foundation  
 **Lead Architect & Author:** Anirudha Puthraya  
 **Organization:** [Veyra-Programming](https://github.com/Veyra-Programming)  
 **Dual-Engine Repository:** [github.com/Veyra-Programming/star-haven](https://github.com/Veyra-Programming/star-haven)  
@@ -30,7 +30,7 @@
 
 ## 🌌 1. Milestone 1 Overview: Dual-Engine Sovereign Architecture
 
-The ODCS Standards Foundation announces the completion of **Milestone 1** and the formal ratification of **ODCS-2.0.0 GA**. 
+The VCS Standards Foundation announces the completion of **Milestone 1** and the formal ratification of **VCS-2.0.0 GA**. 
 
 This milestone transitions digital continuity from a theoretical framework into a production, dual-sovereign runtime environment that completely decouples software execution from network availability and eliminates cloud dependency lock-in.
 
@@ -40,7 +40,7 @@ This milestone transitions digital continuity from a theoretical framework into 
    - Compiles pure Star source code (`main.star`) directly to a standalone **4.9 KB WebAssembly core (`app.wasm`)**.
    - Single-frame 60 FPS performance envelope ($\Delta t \le 16.66\text{ms}$).
    - Cross-platform universal compilation for Web, Windows x64, Linux, and Android (`.apk`).
-2. **🕊️ Haven (Heaven) Language (v2.0)**:
+2. **🕊️ EG (Heaven) Language (v2.0)**:
    - Natural-English grammar syntax (`set`, `remember`, `whenever`, `repeat N times`).
    - Tamper-proof cryptographic `durable record` with immutable construction guarantees.
    - Built-in append-only Merkle Write-Ahead Log (`ContinuityLedger.open()`).
@@ -54,7 +54,7 @@ This milestone transitions digital continuity from a theoretical framework into 
    - Ultra-high-performance pure sovereign web portal deployed at [odcs.in](https://odcs.in) (source at [odcs-website](https://github.com/Veyra-Programming/odcs-website)) powered directly by StarVM WebAssembly (`app.wasm`, 4.9 KB) with zero React or Next.js bloat.
 6. **📦 Sovereign Package Managers Announced (`star pkg` & `haven pkg`)**:
    - Phase 2 package manager roadmap officially established with `star.toml` / `haven.toml` manifests, RFC 8785 deterministic lockfiles, and decentralized hosting at `https://odcshosting.in`.
-   - Comprehensive reference covering all 18 Star standard packages (235 modules) and Haven continuity subsystems published in [`docs/STAR_HAVEN_FULL_REFERENCE.md`](docs/STAR_HAVEN_FULL_REFERENCE.md).
+   - Comprehensive reference covering all 18 Star standard packages (235 modules) and EG continuity subsystems published in [`docs/STAR_HAVEN_FULL_REFERENCE.md`](docs/STAR_HAVEN_FULL_REFERENCE.md).
 
 ---
 
@@ -70,8 +70,8 @@ This milestone transitions digital continuity from a theoretical framework into 
   - `PNCounter`: Commutative increment/decrement vector counter that converges automatically across multi-node partitions.
   - `Add-Wins OR-Set`: State-based observed-remove sets for dynamic collection synchronization without merge conflicts.
 - **Dual-Transport Wire Model**:
-  - `ODCS-REL`: Ordered stream transport for transactional state verification.
-  - `ODCS-DGM`: 0-RTT lightweight datagram protocol for loss-tolerant telemetry broadcasting.
+  - `VCS-REL`: Ordered stream transport for transactional state verification.
+  - `VCS-DGM`: 0-RTT lightweight datagram protocol for loss-tolerant telemetry broadcasting.
 
 ### Layer 3: Runtime & Environmental Sensing
 - **Adaptive Network Probing**: Real-time RTT, jitter ratio, and packet-loss classification.
@@ -92,9 +92,9 @@ This milestone transitions digital continuity from a theoretical framework into 
 
 ## 📊 3. Performance & Benchmark Metrics
 
-Independent benchmarks conducted comparing the ODCS Dual-Engine stack against standard industry web stacks (React 18 + Node.js 20 + PostgreSQL):
+Independent benchmarks conducted comparing the VCS Dual-Engine stack against standard industry web stacks (React 18 + Node.js 20 + PostgreSQL):
 
-| Benchmark Metric | React + Node.js Stack | ODCS Dual-Engine (Star + Haven) | Variance |
+| Benchmark Metric | React + Node.js Stack | VCS Dual-Engine (Star + EG) | Variance |
 | :--- | :--- | :--- | :--- |
 | **Initial Bundle Footprint** | 2,400 KB – 4,800 KB | **4.9 KB** (`app.wasm` binary) | **99.8% smaller** |
 | **Cold Startup / TTI** | 1,450ms | **28ms** | **51x faster** |
@@ -117,9 +117,9 @@ star build apk             # Compiles native release Android APK
 star doctor                # Validates toolchain, Android SDK and environment
 ```
 
-### Haven Language Continuity VM (`haven_lang.py`):
+### EG Programming Language Continuity VM (`haven_lang.py`):
 ```bash
-python haven_lang.py run backend.hvn    # Runs Haven script on native VM
+python haven_lang.py run backend.hvn    # Runs EG script on native VM
 python haven_lang.py lint backend.hvn   # Validates natural-English AST syntax
 python haven_lang.py compile backend.hvn# Transpiles natural-English to Python
 python haven_lang.py repl               # Interactive natural-English prompt shell
@@ -134,8 +134,8 @@ The following release distributions are published with cryptographically sealed 
 1. **Windows x64 / ARM64**:
    - `Star-1.2.0-Windows-x64-Setup.exe` (Standalone GUI Installer)
    - `Star-1.2.0-Windows-x64.zip` (Portable Archive)
-   - `Haven-1.0.0-win64-Setup.exe` (Continuity VM Installer)
-   - `Haven-1.0.0-win64-portable.zip` (Haven Portable Runtime)
+   - `EG-1.0.0-win64-Setup.exe` (Continuity VM Installer)
+   - `EG-1.0.0-win64-portable.zip` (EG Portable Runtime)
 2. **Linux & Container**:
    - `star-1.2.0-universal-sdk.tar.gz` (Universal Linux SDK)
    - `odcs-vps-bundle-ubuntu.tar.gz` (Ubuntu Systemd Server Bundle)
@@ -149,7 +149,7 @@ The following release distributions are published with cryptographically sealed 
 ## 👨‍💻 Creator & Leadership Attribution
 
 **Anirudha Puthraya**  
-*Standards Director & Author · ODCS Standards Foundation*  
+*Standards Director & Author · VCS Standards Foundation*  
 *Organization:* [Veyra-Programming](https://github.com/Veyra-Programming)  
 *Dual-Engine Repository:* [github.com/Veyra-Programming/star-haven](https://github.com/Veyra-Programming/star-haven)  
 *Official Portal:* [https://odcs.in/](https://odcs.in/)  

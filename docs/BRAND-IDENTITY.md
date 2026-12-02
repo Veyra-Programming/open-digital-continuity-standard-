@@ -1,15 +1,15 @@
-# ODCS Brand Identity & Official Logo Specification
-## Document: ODCS-BRAND-001 | Version: 1.0.0
-**Canonical Identifier:** `ODCS-LOGO-ID-2026-v1.0`  
+# VCS Brand Identity & Official Logo Specification
+## Document: VCS-BRAND-001 | Version: 1.0.0
+**Canonical Identifier:** `VCS-LOGO-ID-2026-v1.0`  
 **Official Mark Name:** The Continuity Nexus (Möbius Ribbon & Synchronized Data Blocks)  
-**Standard Authority:** Open Digital Continuity Standard Working Group  
+**Standard Authority:** Veyra Continuity Standard Working Group  
 **Repository Asset Path:** [`assets/odcs-symbol.svg`](../assets/odcs-symbol.svg) • [`assets/odcs-logo.svg`](../assets/odcs-logo.svg)
 
 ---
 
 ## 1. Visual Identity Overview
 
-The official visual identity of the **Open Digital Continuity Standard (ODCS)** embodies the core philosophy:
+The official visual identity of the **Veyra Continuity Standard (VCS)** embodies the core philosophy:
 
 > *"Digital experiences that endure without the network."*
 
@@ -31,18 +31,18 @@ The mark combines mathematical continuity, distributed state replication, and mu
 
 ## 2. Anatomical Symbolism & Deconstruction
 
-| Element | Visual Form | Architectural Meaning in ODCS |
+| Element | Visual Form | Architectural Meaning in VCS |
 | :--- | :--- | :--- |
 | **Left "O" Loop** | Seamless 3D Möbius ribbon | **Layer 1: Local Durability.** Continuous, unbroken local authority of record that never terminates during offline periods. |
 | **Center Crossover** | Bi-directional ribbon bridge | **Layer 2: Transport & Consensus.** Convergence bridge reconciling independent local histories into a unified distributed state. |
 | **Right "S" Curve** | Flowing harmonic curve | **Layer 3: Runtime Adaptation.** Dynamic flexibility to bend and adapt across changing latency, packet loss, and environment modes. |
-| **Ascending Data Cubes** | 4 floating digital voxels | **Layer 4 & CRDT Deltas.** The 4 structural layers of ODCS and discrete, verified mutation packets converging asynchronously. |
+| **Ascending Data Cubes** | 4 floating digital voxels | **Layer 4 & CRDT Deltas.** The 4 structural layers of VCS and discrete, verified mutation packets converging asynchronously. |
 
 ---
 
 ## 3. Official Color Palette & Chromatic Values
 
-The ODCS color system reflects technical authority, deep-space resilience, and luminous digital telemetry.
+The VCS color system reflects technical authority, deep-space resilience, and luminous digital telemetry.
 
 | Color Name | Swatch Code | Hex | RGB | Purpose & Usage |
 | :--- | :--- | :--- | :--- | :--- |
@@ -68,7 +68,7 @@ The ODCS color system reflects technical authority, deep-space resilience, and l
 The official vector and raster assets are stored in the root `/assets` directory:
 
 1. **`assets/odcs-symbol.svg`**: Standalone vector mark without text (ideal for app icons, avatars, social cards, and favicons).
-2. **`assets/odcs-logo.svg`**: Horizontal institutional lockup (symbol + "ODCS" wordmark + "OPEN DIGITAL CONTINUITY STANDARD" title).
+2. **`assets/odcs-logo.svg`**: Horizontal institutional lockup (symbol + "VCS" wordmark + "OPEN DIGITAL CONTINUITY STANDARD" title).
 3. **`assets/favicon.svg`**: Browser favicon optimized for dark and light tab bars.
 
 ---

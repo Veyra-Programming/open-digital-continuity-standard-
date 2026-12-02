@@ -1,10 +1,10 @@
-# Open Digital Continuity Standard (ODCS) — Core Specification
-## Document: ODCS-SPEC-001 | Version: 1.0.0-DRAFT
+# Veyra Continuity Standard (VCS) — Core Specification
+## Document: VCS-SPEC-001 | Version: 1.0.0-DRAFT
 **Category:** Standard Track  
 **Working Group:** Open Digital Continuity Architecture Committee  
 **Status:** Request for Comments (RFC) / Committee Draft  
 **Published:** October 2026  
-**Editors:** Open Digital Continuity Standard Working Group  
+**Editors:** Veyra Continuity Standard Working Group  
 **Canonical URI:** `https://odcs.in/spec/v1.0/`
 
 ---
@@ -13,7 +13,7 @@
 
 Modern software architectures rest on the fragile presumption of persistent, synchronous network connectivity. When networks partition, degrade, or experience high latency, standard applications fail abruptly: mutating operations abort, in-flight user intentions are lost, interfaces lock up, and distributed state fractures.
 
-The **Open Digital Continuity Standard (ODCS)** defines a four-layer architectural framework and interoperability specification for distributed systems, web applications, edge nodes, and mobile clients. ODCS guarantees **Zero Intent Loss**, **Deterministic Local Durability**, **Eventual Distributed Convergence**, and **Degraded Execution Adaptation** across all network conditions—ranging from high-speed fiber to severe packet loss, intermittent cellular, satellite latency, and complete prolonged offline airgaps.
+The **Veyra Continuity Standard (VCS)** defines a four-layer architectural framework and interoperability specification for distributed systems, web applications, edge nodes, and mobile clients. VCS guarantees **Zero Intent Loss**, **Deterministic Local Durability**, **Eventual Distributed Convergence**, and **Degraded Execution Adaptation** across all network conditions—ranging from high-speed fiber to severe packet loss, intermittent cellular, satellite latency, and complete prolonged offline airgaps.
 
 ---
 
@@ -89,7 +89,7 @@ The ODC reference model is structured into four distinct, loosely coupled layers
 ## 4. Cross-Cutting Requirements
 
 ### 4.1 Cryptographic Integrity & Offline Authentication
-1. **Local Authentication Tokens:** ODCS-compliant nodes **MUST** implement asymmetric token caching or cryptographic assertion tokens (e.g., Ed25519-signed delegations) permitting offline user authentication within configurable epoch boundaries.
+1. **Local Authentication Tokens:** VCS-compliant nodes **MUST** implement asymmetric token caching or cryptographic assertion tokens (e.g., Ed25519-signed delegations) permitting offline user authentication within configurable epoch boundaries.
 2. **Mutation Provenance:** Every journaled mutation record **MUST** include a cryptographic hash linking to its parent mutation, forming a verifiable Merkle DAG of local operations.
 
 ### 4.2 Storage Quota and Eviction Protection
@@ -100,7 +100,7 @@ The ODC reference model is structured into four distinct, loosely coupled layers
 
 ## 5. Conformance Classes
 
-Systems seeking ODCS certification **SHALL** declare compliance with one of three conformance classes:
+Systems seeking VCS certification **SHALL** declare compliance with one of three conformance classes:
 
 * **Class C (Core):** Implements Layer 1 (Durability) and Layer 4 (Optimistic UI & Feedback). Suitable for read-heavy portals and form-entry web utilities.
 * **Class S (Standard):** Implements Layer 1, Layer 2, Layer 3, and Layer 4 with basic delta synchronization and network detection. Suitable for mobile apps and collaborative suites.
@@ -110,7 +110,7 @@ Systems seeking ODCS certification **SHALL** declare compliance with one of thre
 
 ## 6. Security Considerations
 
-Offline operations present unique threat vectors, including physical device seizure, clock skew attacks, and replay attacks during synchronization. ODCS mandates:
+Offline operations present unique threat vectors, including physical device seizure, clock skew attacks, and replay attacks during synchronization. VCS mandates:
 - Protection against monotonic clock tampering via logical/vector clocks.
 - Nonce and transaction counter tracking to prevent replay of captured sync packets.
 - Encrypted local persistence using AES-256-GCM or authenticated primitives where sensitive personal or enterprise data is held at rest.

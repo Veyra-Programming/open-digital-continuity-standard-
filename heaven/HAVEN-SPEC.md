@@ -1,13 +1,13 @@
-# Haven Language v4.0 Specification & Standard Reference Manual
+# EG Programming Language v4.0 Specification & Standard Reference Manual
 *Sovereign Innovations, Object-Oriented & Distributed Systems Edition*
 
-**Haven (Heaven Language)** is a general-purpose, natural-English programming language engineered for mission-critical distributed systems, offline-first architectures, enterprise services, and digital continuity. It combines everyday English readability with advanced design-by-contract verification, deterministic finite state machines, fine-grained reactive signals, resilient circuit breakers, statistical anomaly detection, zero-dependency AI vector math, and tamper-evident Merkle state storage.
+**EG (Heaven Language)** is a general-purpose, natural-English programming language engineered for mission-critical distributed systems, offline-first architectures, enterprise services, and digital continuity. It combines everyday English readability with advanced design-by-contract verification, deterministic finite state machines, fine-grained reactive signals, resilient circuit breakers, statistical anomaly detection, zero-dependency AI vector math, and tamper-evident Merkle state storage.
 
 ---
 
 ## 1. Natural English Grammar Core
 
-| Concept | Haven Natural-English Syntax | Target Runtime Equivalent |
+| Concept | EG Natural-English Syntax | Target Runtime Equivalent |
 | :--- | :--- | :--- |
 | **Contracts: Preconditions** | `require amount > 0 otherwise "Positive amount"` | `if not (amount > 0): raise ContractViolationError(...)` |
 | **Contracts: Postconditions** | `ensure balance >= 0 otherwise "No overdraft"` | `if not (balance >= 0): raise ContractViolationError(...)` |
@@ -181,11 +181,11 @@ verify config.verify_integrity() is equal to true
 
 | Command | Purpose |
 | :--- | :--- |
-| `haven run <file.hvn>` | Execute Haven source file on the Haven VM |
+| `haven run <file.hvn>` | Execute EG source file on the EG VM |
 | `haven test [dir/file]` | Run automated test suite with individual timing and summary |
-| `haven new <project_name>` | Scaffold a complete professional Haven project with manifest & tests |
-| `haven format <file.hvn>` | Clean and format Haven source code |
-| `haven compile <file.hvn>` | Transpile Haven source to standard Python 3 |
+| `haven new <project_name>` | Scaffold a complete professional EG project with manifest & tests |
+| `haven format <file.hvn>` | Clean and format EG source code |
+| `haven compile <file.hvn>` | Transpile EG source to standard Python 3 |
 | `haven lint <file.hvn>` | Validate syntax and AST compliance |
 | `haven repl` | Launch supercharged interactive REPL with live evaluation |
 | `haven info` / `--version` | Display enterprise runtime system report |

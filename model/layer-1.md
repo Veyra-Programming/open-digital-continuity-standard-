@@ -1,5 +1,5 @@
-# ODCS Layer 1 Specification: Local Durability & Cryptographic Storage
-## Specification Document: ODCS-SPEC-002 | Version: 1.0.0-DRAFT
+# VCS Layer 1 Specification: Local Durability & Cryptographic Storage
+## Specification Document: VCS-SPEC-002 | Version: 1.0.0-DRAFT
 **Layer:** Layer 1 (Foundational Durability)  
 **Parent Document:** [ODC-MODEL.md](./ODC-MODEL.md)  
 **Status:** Working Draft
@@ -8,21 +8,21 @@
 
 ## 1. Overview and Purpose
 
-Layer 1 (L1) forms the physical durability anchor of the Open Digital Continuity Standard. Its fundamental invariant is:
+Layer 1 (L1) forms the physical durability anchor of the Veyra Continuity Standard. Its fundamental invariant is:
 
 > **The Durability Invariant:** *No user action, state transition, or mutation acknowledged to upper layers shall ever be lost due to application crashes, operating system terminations, device battery exhaustion, or power failure.*
 
-Traditional cloud applications write to remote network sockets first, treating local memory as volatile scratchpads. In an ODCS architecture, **local non-volatile storage is the primary authority of record** for client-initiated operations until upstream synchronization succeeds.
+Traditional cloud applications write to remote network sockets first, treating local memory as volatile scratchpads. In an VCS architecture, **local non-volatile storage is the primary authority of record** for client-initiated operations until upstream synchronization succeeds.
 
 ---
 
 ## 2. Mandatory Structural Components
 
-Every ODCS Layer 1 implementation **MUST** furnish three decoupled subsystems:
+Every VCS Layer 1 implementation **MUST** furnish three decoupled subsystems:
 
 ```
 ┌────────────────────────────────────────────────────────┐
-│               ODCS LAYER 1 STORAGE STACK               │
+│               VCS LAYER 1 STORAGE STACK               │
 ├────────────────────────────────────────────────────────┤
 │  1. Mutation Journal (Write-Ahead Log / Outbox)        │
 │     - Append-only journal of serialized operations     │
@@ -53,7 +53,7 @@ Every ODCS Layer 1 implementation **MUST** furnish three decoupled subsystems:
 1. Mutation records **MUST** carry an identifier that is temporally sortable and strictly monotonic on that node. The **RECOMMENDED** format is **UUIDv7** (combining Unix millisecond timestamps with sub-millisecond counter and entropy) or ULID.
 
 ### 3.3 Mutation Record Schema
-An ODCS Layer 1 Mutation record **SHALL** adhere to the following schema:
+An VCS Layer 1 Mutation record **SHALL** adhere to the following schema:
 
 ```json
 {

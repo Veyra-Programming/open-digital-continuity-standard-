@@ -1,5 +1,5 @@
-# ODCS Layer 4 Specification: Application & Continuity UX
-## Specification Document: ODCS-SPEC-005 | Version: 1.0.0-DRAFT
+# VCS Layer 4 Specification: Application & Continuity UX
+## Specification Document: VCS-SPEC-005 | Version: 1.0.0-DRAFT
 **Layer:** Layer 4 (Application Interface & Human Continuity)  
 **Parent Document:** [ODC-MODEL.md](./ODC-MODEL.md)  
 **Status:** Working Draft
@@ -8,11 +8,11 @@
 
 ## 1. Overview and Purpose
 
-Layer 4 (L4) defines the human-computer interaction layer of the Open Digital Continuity Standard. Its fundamental invariant is:
+Layer 4 (L4) defines the human-computer interaction layer of the Veyra Continuity Standard. Its fundamental invariant is:
 
 > **The Zero Intent Loss UX Invariant:** *A user's expressed intention—whether entering data, toggling a control, submitting a transaction, or drafting content—shall never be rejected, wiped, or blocked by the user interface due to the transient state of a computer network.*
 
-Traditional web applications disable buttons, display intrusive loading spinners, and show modal error banners ("Network connection lost. Please try again.") that erase partially completed forms. ODCS Layer 4 mandates **Optimistic State Rendering**, **Non-Blocking Continuity Affordances**, and **Zero-Friction Intent Preservation**.
+Traditional web applications disable buttons, display intrusive loading spinners, and show modal error banners ("Network connection lost. Please try again.") that erase partially completed forms. VCS Layer 4 mandates **Optimistic State Rendering**, **Non-Blocking Continuity Affordances**, and **Zero-Friction Intent Preservation**.
 
 ---
 
@@ -20,7 +20,7 @@ Traditional web applications disable buttons, display intrusive loading spinners
 
 ```
 ┌────────────────────────────────────────────────────────┐
-│               ODCS LAYER 4 UX PATTERNS                 │
+│               VCS LAYER 4 UX PATTERNS                 │
 ├────────────────────────────────────────────────────────┤
 │  1. Optimistic State Execution                         │
 │     - Instantaneous (<16ms) DOM/view update            │
@@ -52,7 +52,7 @@ Traditional web applications disable buttons, display intrusive loading spinners
 2. If Layer 2 reports an unresolvable transaction rejection (e.g. business rule violation or validation failure), Layer 4 **MUST** notify the user contextually and offer an undo/edit action, without wiping other unrelated user work.
 
 ### 3.2 Standardized Continuity Affordance Taxonomy
-Applications conforming to ODCS **MUST** expose an ambient continuity indicator adopting the following standardized semantic states:
+Applications conforming to VCS **MUST** expose an ambient continuity indicator adopting the following standardized semantic states:
 
 | Semantic State | Icon / Token | User-Facing Label | Meaning |
 | :--- | :--- | :--- | :--- |
@@ -62,7 +62,7 @@ Applications conforming to ODCS **MUST** expose an ambient continuity indicator 
 | **STATE_CONFLICT** | Red Alert / Split | `Action Required` | Manual conflict resolution requires user review. |
 
 ### 3.3 Zero-Loss Form Guarantees
-1. Any text input, radio selection, or file attachment staged in an ODCS view **MUST** be debounced and mirrored to Layer 1 storage within **500 milliseconds** of input.
+1. Any text input, radio selection, or file attachment staged in an VCS view **MUST** be debounced and mirrored to Layer 1 storage within **500 milliseconds** of input.
 2. If the user accidentally closes the browser tab, reloads the page, or experiences a device reboot, the input state **MUST** be reconstructed precisely upon next launch.
 
 ---

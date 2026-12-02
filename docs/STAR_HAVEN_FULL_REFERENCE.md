@@ -1,7 +1,7 @@
-# The Sovereign Dual-Engine Architecture: Full Specification of Star Programming Language & Haven Language
+# The Sovereign Dual-Engine Architecture: Full Specification of Star Programming Language & EG Programming Language
 
-**Specification:** ODCS-2.0.0 GA Official Reference  
-**Standards Body:** ODCS Standards Working Group  
+**Specification:** VCS-2.0.0 GA Official Reference  
+**Standards Body:** VCS Standards Working Group  
 **Author & Standards Director:** Anirudha Puthraya  
 **Ratification Status:** Milestone 1 Shipped & Ratified (100% Conformance)  
 **Date:** November 2026  
@@ -10,7 +10,7 @@
 
 > [!IMPORTANT]
 > ### 📦 OFFICIAL ANNOUNCEMENT: SOVEREIGN PACKAGE MANAGERS COMING SOON!
-> The ODCS Standards Working Group officially announces that sovereign decentralized package managers for both ecosystems—**Star Package Manager (`star pkg`)** and **Haven Package Manager (`haven pkg`)**—are actively entering Phase 2 implementation.
+> The VCS Standards Working Group officially announces that sovereign decentralized package managers for both ecosystems—**Star Package Manager (`star pkg`)** and **EG Package Manager (`haven pkg`)**—are actively entering Phase 2 implementation.
 > - **Manifest Specifications:** `star.toml` and `haven.toml` sovereign project manifests with semantic versioning and cryptographic checksum pinning.
 > - **Deterministic Lockfiles:** `star.lock` and `haven.lock` formatted in RFC 8785 canonical JSON sorting for bit-for-bit reproducible offline builds.
 > - **Zero-Dependency Local Cache:** Global artifact caching at `~/.star/packages/` and `~/.haven/pkg_cache/` enabling instant offline compilation without internet access.
@@ -22,11 +22,11 @@
 
 For three decades, modern computing has relied on the **fragile client-server synchronous RPC paradigm**. Applications developed under this model assume a permanent, low-latency connection to a centralized cloud. When network conditions degrade, users face spinner screens, 504 Gateway Timeouts, and wiped form inputs.
 
-The **Open Digital Continuity Standard (ODCS-2.0.0)** completely replaces this paradigm with a **Sovereign Dual-Engine Architecture**:
+The **Veyra Continuity Standard (VCS-2.0.0)** completely replaces this paradigm with a **Sovereign Dual-Engine Architecture**:
 
 ```
 +-----------------------------------------------------------------------------+
-|                          ODCS-2.0.0 DUAL-ENGINE ARCHITECTURE               |
+|                          VCS-2.0.0 DUAL-ENGINE ARCHITECTURE               |
 +-----------------------------------------------------------------------------+
 |  FRONTEND SOVEREIGN ENGINE: STAR PROGRAMMING LANGUAGE (v1.2.0 GA)           |
 |  - Authoring: Declarative UI Tree in Pure Star Syntax                       |
@@ -360,13 +360,13 @@ Star Language features an exhaustive 235-module standard library organized into 
 
 ---
 
-## 3. Complete Haven (Heaven) Language Specification (v2.0)
+## 3. Complete EG (Heaven) Language Specification (v2.0)
 
-Haven Language is the world's first programming language designed from the grammar level to treat **connectivity as an intermittent transport**. Its Natural-English grammar makes safety policies, medical orders, and financial contracts directly readable by human auditors.
+EG Programming Language is the world's first programming language designed from the grammar level to treat **connectivity as an intermittent transport**. Its Natural-English grammar makes safety policies, medical orders, and financial contracts directly readable by human auditors.
 
 ### 3.1 Natural English Syntax Rules
 
-| Operation | Haven Natural-English Syntax | Python Target Equivalent |
+| Operation | EG Natural-English Syntax | Python Target Equivalent |
 | :--- | :--- | :--- |
 | **Variable Assignment** | `set patient_name to "Alice"` | `patient_name = "Alice"` |
 | **Declaration** | `let temperature be 98.6` | `temperature = 98.6` |
@@ -380,9 +380,9 @@ Haven Language is the world's first programming language designed from the gramm
 | **WAL Checkpoint** | `checkpoint record as "tag" into ledger` | Monotonic append-only Write-Ahead Log block |
 | **Error Recovery** | `try:`<br>&nbsp;&nbsp;&nbsp;&nbsp;`...`<br>`on error as err:`<br>&nbsp;&nbsp;&nbsp;&nbsp;`...`<br>`always:` | `try:`<br>&nbsp;&nbsp;&nbsp;&nbsp;`...`<br>`except Exception as err:`<br>&nbsp;&nbsp;&nbsp;&nbsp;`...`<br>`finally:` |
 
-### 3.2 Full Haven Modules & Subsystems
+### 3.2 Full EG Modules & Subsystems
 
-Located in `Lib/haven` and `Lib/odcs`, the Haven runtime provides 48+ native continuity primitives:
+Located in `Lib/haven` and `Lib/odcs`, the EG runtime provides 48+ native continuity primitives:
 
 #### Core Modules (`Lib/haven`)
 - `haven.agents`: Sovereign decentralized agent orchestration, consensus routing, and inter-node task coordination.
@@ -459,7 +459,7 @@ Located in `Lib/haven` and `Lib/odcs`, the Haven runtime provides 48+ native con
 
 ## 5. End-to-End Mission-Critical Synergy Walkthrough
 
-The following production example demonstrates how the Star frontend UI and the Haven backend continuity engine work together during an emergency field rescue where network connectivity is completely severed:
+The following production example demonstrates how the Star frontend UI and the EG backend continuity engine work together during an emergency field rescue where network connectivity is completely severed:
 
 ### Frontend: Star Declarative UI (`field_rescue.star`)
 ```star
@@ -488,7 +488,7 @@ app EmergencyTriagePortal
 end
 ```
 
-### Backend: Haven Natural-English Continuity Ledger (`emergency_ledger.hvn`)
+### Backend: EG Natural-English Continuity Ledger (`emergency_ledger.hvn`)
 ```haven
 # ==============================================================================
 # Sovereign Emergency Continuity Backend (emergency_ledger.hvn)
@@ -524,4 +524,4 @@ define record_vitals(encounter_id, patient, hr, lat, lon):
 Even if the cell tower collapsed and fiber backhauls are severed, the paramedic's input is **never lost**. It is committed locally in $< 0.15\text{ms}$ to an immutable SHA-256 Merkle chain, optimistically updated in the Star UI at 60 FPS, and synchronized algebraically across all rescue devices the moment radio contact is re-established.
 
 ---
-*Open Digital Continuity Standard (ODCS-2.0.0 GA) · Certified by Veyra-Programming Standards Working Group.*
+*Veyra Continuity Standard (VCS-2.0.0 GA) · Certified by Veyra-Programming Standards Working Group.*

@@ -5,7 +5,7 @@
 - [ ] Specification / Documentation
 - [ ] Backend / Continuity Engine
 - [ ] Frontend / Developer Portal
-- [ ] SDK / Language Tooling (`odcs-sdk`, npm, Star, Haven)
+- [ ] SDK / Language Tooling (`odcs-sdk`, npm, Star, EG)
 - [ ] Bug Fix / Tests
 
 ## Checklist

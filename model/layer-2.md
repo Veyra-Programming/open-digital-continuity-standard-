@@ -1,5 +1,5 @@
-# ODCS Layer 2 Specification: Transport, Synchronization & Consensus
-## Specification Document: ODCS-SPEC-003 | Version: 1.0.0-DRAFT
+# VCS Layer 2 Specification: Transport, Synchronization & Consensus
+## Specification Document: VCS-SPEC-003 | Version: 1.0.0-DRAFT
 **Layer:** Layer 2 (Distributed Synchronization & Consensus)  
 **Parent Document:** [ODC-MODEL.md](./ODC-MODEL.md)  
 **Status:** Working Draft
@@ -8,11 +8,11 @@
 
 ## 1. Overview and Purpose
 
-Layer 2 (L2) establishes the distributed replication fabric for ODCS. Its core invariant is:
+Layer 2 (L2) establishes the distributed replication fabric for VCS. Its core invariant is:
 
 > **The Eventual Convergence Invariant:** *Disconnected nodes that process local mutations independently in any arbitrary temporal order shall automatically reach a mathematically identical distributed state upon reconnection, without data destruction or silent data loss.*
 
-In traditional architectures, concurrent updates during offline periods cause destructive overwrite race conditions (e.g. standard SQL `UPDATE` overwriting concurrent edits). ODCS Layer 2 replaces destructive updates with **Conflict-Free Replicated Data Types (CRDTs)**, **Vector Clocks**, and **Store-and-Forward Outbox Synchronization Pipelines**.
+In traditional architectures, concurrent updates during offline periods cause destructive overwrite race conditions (e.g. standard SQL `UPDATE` overwriting concurrent edits). VCS Layer 2 replaces destructive updates with **Conflict-Free Replicated Data Types (CRDTs)**, **Vector Clocks**, and **Store-and-Forward Outbox Synchronization Pipelines**.
 
 ---
 
@@ -20,7 +20,7 @@ In traditional architectures, concurrent updates during offline periods cause de
 
 ```
 ┌────────────────────────────────────────────────────────┐
-│               ODCS LAYER 2 SYNC PIPELINE               │
+│               VCS LAYER 2 SYNC PIPELINE               │
 ├────────────────────────────────────────────────────────┤
 │  1. Transport Abstraction Layer (TAL)                  │
 │     - Automatic protocol failover:                     │

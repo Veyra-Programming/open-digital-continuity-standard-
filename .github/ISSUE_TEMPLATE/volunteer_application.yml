@@ -1,12 +1,12 @@
 name: Volunteer Developer / Contributor Application
-description: Apply to join ODCS as a volunteer software developer or open-source contributor
+description: Apply to join VCS as a volunteer software developer or open-source contributor
 title: "[Volunteer]: <Your Name> — <Role>"
 labels: ["volunteer", "contributor"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for applying to contribute to the **Open Digital Continuity Standard (ODCS)**!
+        Thank you for applying to contribute to the **Veyra Continuity Standard (VCS)**!
         Please fill out the details below. See `VOLUNTEERS.md` for role descriptions.
   - type: input
     id: full_name
@@ -22,7 +22,7 @@ body:
       options:
         - Backend & Continuity Systems Developer (Python / FastAPI)
         - Frontend & Developer Portal Engineer (Next.js / TypeScript)
-        - SDK & Language Tooling Contributor (odcs-sdk / npm / Star / Haven)
+        - SDK & Language Tooling Contributor (odcs-sdk / npm / Star / EG)
         - Telegram Bot & Automation Engineer
         - Technical Writer / QA / Security Reviewer
     validations:

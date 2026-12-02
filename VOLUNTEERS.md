@@ -1,6 +1,6 @@
-# ODCS Volunteer Software Developer & Contributor Program
+# VCS Volunteer Software Developer & Contributor Program
 
-Welcome to the **Open Digital Continuity Standard (ODCS)** Volunteer Hiring & Contributor Program!  
+Welcome to the **Veyra Continuity Standard (VCS)** Volunteer Hiring & Contributor Program!  
 We are building open, offline-first, Zero-Intent-Loss, and human-governed digital infrastructure (`https://odcs.in`) under the **Apache-2.0** license.
 
 ---
@@ -15,8 +15,8 @@ We are building open, offline-first, Zero-Intent-Loss, and human-governed digita
 - **Focus:** `odcs.in` Developer Portal (`/dev`, `/developer/api`), Admin Console (`/admin`), Mail UI, responsive Tailwind CSS, Recharts analytics, and interactive API Playground.
 - **Skills:** Next.js App Router, TypeScript, React, Tailwind CSS, Lucide Icons.
 
-### 3. SDK & Language Tooling Contributor (Python / npm / Star / Haven)
-- **Focus:** Maintaining the official Python SDK (`odcs-sdk` on PyPI), npm SDK (`@veyra-organization-/odcs-sdk`), Star Language (`v1.2+`), and Haven Language (`v4.0`).
+### 3. SDK & Language Tooling Contributor (Python / npm / Star / EG)
+- **Focus:** Maintaining the official Python SDK (`odcs-sdk` on PyPI), npm SDK (`@veyra-organization-/odcs-sdk`), Star Language (`v1.2+`), and EG Programming Language (`v4.0`).
 - **Skills:** Python packaging, TypeScript/ESM, compilers, CLI design, unit testing.
 
 ### 4. Telegram Bot & Community Automation Engineer

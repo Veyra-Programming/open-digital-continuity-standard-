@@ -1,11 +1,11 @@
-# ODCS Implementation Guide: Building Resilient Applications
+# VCS Implementation Guide: Building Resilient Applications
 ## Developer Handbook & Integration Recipes | Version 1.0.0-DRAFT
 
 ---
 
 ## 1. Introduction
 
-This guide provides concrete, copy-pasteable patterns for implementing the four layers of the Open Digital Continuity Standard in modern web and distributed applications.
+This guide provides concrete, copy-pasteable patterns for implementing the four layers of the Veyra Continuity Standard in modern web and distributed applications.
 
 ---
 

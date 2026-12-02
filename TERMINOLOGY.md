@@ -1,8 +1,8 @@
-# Open Digital Continuity Standard (ODCS)
+# Veyra Continuity Standard (VCS)
 
 ## Terminology and Definitions
 
-**Document ID:** ODCS-TERM-001  
+**Document ID:** VCS-TERM-001  
 **Version:** 0.1.0-draft  
 **Status:** Experimental Draft  
 **Parent Specification:** `SPECIFICATION.md`  
@@ -13,11 +13,11 @@
 
 ## 1. Purpose
 
-This document establishes the terminology used throughout the Open Digital Continuity Standard (ODCS).
+This document establishes the terminology used throughout the Veyra Continuity Standard (VCS).
 
 Consistent terminology is necessary for writing unambiguous requirements, designing interoperable implementations, developing conformance tests, and reviewing proposed changes.
 
-The definitions in this document apply to ODCS specification documents unless a particular document explicitly defines a narrower context.
+The definitions in this document apply to VCS specification documents unless a particular document explicitly defines a narrower context.
 
 This document is a draft. Definitions may be revised through the project's documented review process.
 
@@ -49,7 +49,7 @@ Indicates that a behavior is generally discouraged, although a documented except
 
 Indicates a permitted option that is neither mandatory nor discouraged.
 
-These terms are intended to follow established RFC-style conventions. Their precise interpretation should be consistent across normative ODCS documents.
+These terms are intended to follow established RFC-style conventions. Their precise interpretation should be consistent across normative VCS documents.
 
 ## 3. Foundational Concepts
 
@@ -425,7 +425,7 @@ The practice of limiting collection, retention, and processing to what is necess
 
 ### 11.1 Conformance
 
-Satisfaction of the applicable normative requirements of a specified ODCS version and profile.
+Satisfaction of the applicable normative requirements of a specified VCS version and profile.
 
 ### 11.2 Conformance Requirement
 
@@ -461,7 +461,7 @@ Explanatory material that helps readers understand a specification but does not 
 
 ## 12. Interpretation Rules
 
-The following rules apply to terminology used across ODCS documents.
+The following rules apply to terminology used across VCS documents.
 
 1. Defined terms should be used consistently.
 2. A term should not be assigned a conflicting meaning in another document without an explicit qualification.
@@ -513,4 +513,4 @@ These references describe intended project documents and do not imply that every
 
 ---
 
-**End of Document — ODCS-TERM-001**
+**End of Document — VCS-TERM-001**

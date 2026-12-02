@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Haven Language v4.0 — Next-Gen Innovations, Object-Oriented & Sovereign Systems Edition
+EG Programming Language v4.0 — Next-Gen Innovations, Object-Oriented & Sovereign Systems Edition
 Engineered for Mission-Critical Distributed Systems, Offline-First Applications, and Digital Continuity.
 
 Sovereign Innovations & Advanced Concepts:
@@ -54,11 +54,11 @@ HAVEN_CODENAME = "Sovereign Innovations Edition"
 
 
 class HavenSyntaxError(SyntaxError):
-    """Raised when Haven source cannot be cleanly lowered to executable AST."""
+    """Raised when EG source cannot be cleanly lowered to executable AST."""
 
 
 # ---------------------------------------------------------------------------
-# Enterprise Runtime Prelude injected before executing Haven programs
+# Enterprise Runtime Prelude injected before executing EG programs
 # ---------------------------------------------------------------------------
 
 HAVEN_PRELUDE = '''
@@ -531,7 +531,7 @@ def write_csv(path, rows, headers=None):
 # ---------------------------------------------------------------------------
 
 def fetch_get(url, headers=None, timeout=10):
-    req_headers = {"User-Agent": f"Haven-Language/{HAVEN_VERSION}"}
+    req_headers = {"User-Agent": f"EG-Language/{HAVEN_VERSION}"}
     if headers and isinstance(headers, dict):
         req_headers.update(headers)
     req = _url_req.Request(str(url), headers=req_headers, method="GET")
@@ -574,7 +574,7 @@ def fetch_get(url, headers=None, timeout=10):
 
 
 def fetch_post(url, payload=None, headers=None, timeout=10):
-    req_headers = {"User-Agent": f"Haven-Language/{HAVEN_VERSION}"}
+    req_headers = {"User-Agent": f"EG-Language/{HAVEN_VERSION}"}
     if headers and isinstance(headers, dict):
         req_headers.update(headers)
     body_bytes = b""
@@ -1974,7 +1974,7 @@ def _split_strings_and_code(text: str) -> List[Tuple[bool, str]]:
 
 
 def _auto_interpolate_string(parts: List[Tuple[bool, str]]) -> List[Tuple[bool, str]]:
-    """Convert Haven strings containing `{identifier}` into Python f-strings cleanly."""
+    """Convert EG strings containing `{identifier}` into Python f-strings cleanly."""
     interp_re = re.compile(r"\{[a-zA-Z_][a-zA-Z0-9_]*(?:\.[a-zA-Z_][a-zA-Z0-9_]*|\[[^\]]+\]|\([^)]*\))*\}")
     out: List[Tuple[bool, str]] = []
     for idx, (is_str, chunk) in enumerate(parts):
@@ -2388,7 +2388,7 @@ def _fold_nested_parens(expr: str) -> str:
 
 
 def _fold_pipeline(expr: str) -> str:
-    """Compile Haven pipeline chains (`a |> fn(_) |> show(_)`) left-to-right."""
+    """Compile EG pipeline chains (`a |> fn(_) |> show(_)`) left-to-right."""
     expr = _replace_copy_with(expr)
     if "|>" not in expr:
         return _replace_or_else(expr)
@@ -2436,7 +2436,7 @@ def _preprocess_multiline_pipelines(lines: List[str]) -> List[str]:
 
 def transpile_haven(source: str, include_prelude: bool = True) -> str:
     """
-    Transpile Haven (.hvn) Natural-English, Object-Oriented & Enterprise syntax to Python 3.
+    Transpile EG (.hvn) Natural-English, Object-Oriented & Enterprise syntax to Python 3.
     """
     lines = _preprocess_multiline_pipelines(source.splitlines())
     out_lines: List[str] = []
@@ -2870,7 +2870,7 @@ def transpile_haven(source: str, include_prelude: bool = True) -> str:
 
     body = _convert_call_named_colons("\n".join(out_lines))
     if include_prelude:
-        return HAVEN_PRELUDE.lstrip() + "\n# --- Transpiled Haven User Program ---\n" + body + "\n"
+        return HAVEN_PRELUDE.lstrip() + "\n# --- Transpiled EG User Program ---\n" + body + "\n"
     return body + "\n"
 
 
@@ -2883,14 +2883,14 @@ def format_haven_diagnostic(src: str, exc: SyntaxError, filename: str) -> str:
     pointer = " " * max(0, col - 1) + "^^^"
     suggestion = ""
     if "==" in err_line:
-        suggestion = "\n  💡 Tip: Haven natural-English comparison is 'is equal to' (or '==')."
+        suggestion = "\n  💡 Tip: EG natural-English comparison is 'is equal to' (or '==')."
     elif "def " in err_line:
-        suggestion = "\n  💡 Tip: Define Haven functions using 'define function_name(args):'."
+        suggestion = "\n  💡 Tip: Define EG functions using 'define function_name(args):'."
     elif "=" in err_line and "set " not in err_line and "let " not in err_line and "remember " not in err_line:
-        suggestion = "\n  💡 Tip: Assign variables in Haven using 'set var to val' or 'let var be val'."
+        suggestion = "\n  💡 Tip: Assign variables in EG using 'set var to val' or 'let var be val'."
 
     return (
-        f"\n\033[91m[Haven SyntaxError]\033[0m in {filename} at line {lineno}, column {col}:\n"
+        f"\n\033[91m[EG SyntaxError]\033[0m in {filename} at line {lineno}, column {col}:\n"
         f"  {lineno:4d} | {err_line}\n"
         f"       | {pointer}\n"
         f"  Error: {exc.msg}{suggestion}\n"
@@ -2917,7 +2917,7 @@ def execute_haven_file(path: str, show_compiled: bool = False) -> int:
 
 
 def run_haven_tests(target_path: str = ".") -> int:
-    """Discover and execute all Haven test scripts (.hvn) reporting test status and timing."""
+    """Discover and execute all EG test scripts (.hvn) reporting test status and timing."""
     test_files = []
     if os.path.isfile(target_path):
         test_files = [target_path]
@@ -2925,15 +2925,15 @@ def run_haven_tests(target_path: str = ".") -> int:
         for root, dirs, files in os.walk(target_path):
             dirs[:] = [d for d in dirs if d not in (".git", "node_modules", "dist", "build", "__pycache__")]
             for f in sorted(files):
-                if f.endswith(".hvn"):
+                if f.endswith((".eg", ".hvn", ".haven", ".heaven")):
                     test_files.append(os.path.join(root, f))
 
     if not test_files:
-        print(f"No Haven test suites (.hvn) found in '{target_path}'.")
+        print(f"No EG test suites (.hvn) found in '{target_path}'.")
         return 0
 
     print("============================================================")
-    print(f"🧪 Haven Language v{HAVEN_VERSION} Automated Test Suite Runner")
+    print(f"🧪 EG Programming Language v{HAVEN_VERSION} Automated Test Suite Runner")
     print(f"   Target: {target_path} | Discovered: {len(test_files)} suite(s)")
     print("============================================================")
 
@@ -2966,7 +2966,7 @@ def run_haven_tests(target_path: str = ".") -> int:
 
 
 def scaffold_new_project(project_name: str) -> int:
-    """Scaffold a professional enterprise Haven project."""
+    """Scaffold a professional enterprise EG project."""
     base_dir = os.path.abspath(project_name)
     if os.path.exists(base_dir):
         print(f"\033[91m[Error]\033[0m Directory '{project_name}' already exists.")
@@ -2980,10 +2980,10 @@ def scaffold_new_project(project_name: str) -> int:
     manifest = {
         "name": project_name,
         "version": "1.0.0",
-        "description": f"Enterprise application authored in Haven Language v{HAVEN_VERSION}",
+        "description": f"Enterprise application authored in EG Programming Language v{HAVEN_VERSION}",
         "entry": "src/main.hvn",
         "test_target": "tests/",
-        "author": "Haven Enterprise Architect",
+        "author": "EG Enterprise Architect",
         "license": "Apache-2.0",
         "haven_version": f">={HAVEN_VERSION}",
     }
@@ -2991,8 +2991,8 @@ def scaffold_new_project(project_name: str) -> int:
         json.dump(manifest, f, indent=2)
 
     main_code = textwrap.dedent(f"""\
-        // {project_name} — Haven Language Enterprise Application
-        // Authored in Haven v{HAVEN_VERSION} Natural-English Syntax
+        // {project_name} — EG Programming Language Enterprise Application
+        // Authored in EG v{HAVEN_VERSION} Natural-English Syntax
 
         say "============================================================"
         say "🕊️  {project_name.upper()} • ENTERPRISE SERVICE ONLINE"
@@ -3031,7 +3031,7 @@ def scaffold_new_project(project_name: str) -> int:
         f.write(main_code)
 
     test_code = textwrap.dedent("""\
-        // Automated Unit Tests for Haven Application
+        // Automated Unit Tests for EG Application
         say "Verifying application service integrity..."
 
         verify 2 + 2 is equal to 4 otherwise "Math assertion failed"
@@ -3046,7 +3046,7 @@ def scaffold_new_project(project_name: str) -> int:
     readme_content = textwrap.dedent(f"""\
         # {project_name}
 
-        Enterprise application authored in **Haven Language v{HAVEN_VERSION} ({HAVEN_CODENAME})**.
+        Enterprise application authored in **EG Programming Language v{HAVEN_VERSION} ({HAVEN_CODENAME})**.
 
         ## Getting Started
 
@@ -3071,7 +3071,7 @@ def scaffold_new_project(project_name: str) -> int:
     with open(os.path.join(base_dir, ".gitignore"), "w", encoding="utf-8") as f:
         f.write("__pycache__/\n*.wal\n*.log\n*.tmp\n*.db\n")
 
-    print(f"\033[92m✓ Successfully created Haven project:\033[0m {project_name}/")
+    print(f"\033[92m✓ Successfully created EG project:\033[0m {project_name}/")
     print(f"   • {project_name}/haven.json")
     print(f"   • {project_name}/src/main.hvn")
     print(f"   • {project_name}/tests/test_main.hvn")
@@ -3081,7 +3081,7 @@ def scaffold_new_project(project_name: str) -> int:
 
 
 def format_haven_source(file_path: str) -> int:
-    """Format and clean up a Haven source code file."""
+    """Format and clean up a EG source code file."""
     if not os.path.isfile(file_path):
         print(f"\033[91m[Error]\033[0m File '{file_path}' not found.")
         return 1
@@ -3105,9 +3105,9 @@ def format_haven_source(file_path: str) -> int:
 def print_system_info() -> int:
     """Print complete enterprise toolchain and system diagnostic report."""
     print("============================================================")
-    print(f"🕊️  HAVEN PROGRAMMING LANGUAGE • RUNTIME SYSTEM REPORT")
+    print(f"🕊️  EG PROGRAMMING LANGUAGE • RUNTIME SYSTEM REPORT")
     print("============================================================")
-    print(f"  Language Version:   Haven v{HAVEN_VERSION} ({HAVEN_CODENAME})")
+    print(f"  Language Version:   EG v{HAVEN_VERSION} ({HAVEN_CODENAME})")
     print(f"  VM Runtime Engine:  Python {sys.version.split()[0]} ({platform.python_implementation()})")
     print(f"  Operating System:   {platform.system()} {platform.release()} ({platform.machine()})")
     print(f"  Platform Node:      {platform.node()}")
@@ -3144,13 +3144,13 @@ def print_system_info() -> int:
 
 
 def launch_haven_repl() -> int:
-    """Launch interactive Haven command-line REPL with live evaluation and helper commands."""
+    """Launch interactive EG command-line REPL with live evaluation and helper commands."""
     try:
         import readline
     except ImportError:
         pass
 
-    print(f"\033[95m🕊️  Haven Language v{HAVEN_VERSION} Interactive REPL\033[0m")
+    print(f"\033[95m🕊️  EG Programming Language v{HAVEN_VERSION} Interactive REPL\033[0m")
     print(f"   Edition: {HAVEN_CODENAME} | Batteries: 120+ Sovereign & Enterprise Functions")
     print("   Type \033[93m:help\033[0m for cheatsheet, \033[93m:modules\033[0m for standard library, \033[93mexit\033[0m to quit.")
     print("------------------------------------------------------------")
@@ -3162,7 +3162,7 @@ def launch_haven_repl() -> int:
         try:
             line = input("\033[95mhaven\033[0m\033[90m>\033[0m ")
         except (EOFError, KeyboardInterrupt):
-            print("\nExiting Haven REPL.")
+            print("\nExiting EG REPL.")
             break
 
         stripped = line.strip()
@@ -3173,7 +3173,7 @@ def launch_haven_repl() -> int:
             break
         if stripped == ":help":
             print(textwrap.dedent("""
-                Haven Language v4.0 Sovereign Cheatsheet:
+                EG Programming Language v4.0 Sovereign Cheatsheet:
                   Contracts:   require amount > 0 otherwise "Positive amount required"
                                ensure balance >= 0 otherwise "No overdraft"
                   State Mach:  define state_machine Flow: initial: "init", transition run: "init" -> "done"
@@ -3272,20 +3272,20 @@ def launch_haven_repl() -> int:
                 code_obj = compile(py, "<repl>", "exec")
                 exec(code_obj, ns)
         except Exception as exc:
-            print(f"\033[91m[Haven Error]\033[0m {exc}")
+            print(f"\033[91m[EG Error]\033[0m {exc}")
 
     return 0
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description=f"Haven Language v{HAVEN_VERSION} ({HAVEN_CODENAME}) Toolchain & VM"
+        description=f"EG Programming Language v{HAVEN_VERSION} ({HAVEN_CODENAME}) Toolchain & VM"
     )
     parser.add_argument(
         "--version",
         "-v",
         action="version",
-        version=f"Haven Language v{HAVEN_VERSION} ({HAVEN_CODENAME})",
+        version=f"EG Programming Language v{HAVEN_VERSION} ({HAVEN_CODENAME})",
     )
     sub = parser.add_subparsers(dest="cmd")
 
@@ -3296,18 +3296,18 @@ def main() -> int:
     p_comp = sub.add_parser("compile", help="Transpile a .hvn script to Python")
     p_comp.add_argument("file", help="Path to .hvn file")
 
-    p_lint = sub.add_parser("lint", help="Validate Haven syntax without executing")
+    p_lint = sub.add_parser("lint", help="Validate EG syntax without executing")
     p_lint.add_argument("file", help="Path to .hvn file")
 
-    sub.add_parser("repl", help="Launch interactive Haven REPL")
+    sub.add_parser("repl", help="Launch interactive EG REPL")
 
-    p_test = sub.add_parser("test", help="Discover and execute Haven test suites")
+    p_test = sub.add_parser("test", help="Discover and execute EG test suites")
     p_test.add_argument("target", nargs="?", default="heaven/examples", help="Target test directory or file")
 
-    p_new = sub.add_parser("new", help="Scaffold a new professional enterprise Haven project")
+    p_new = sub.add_parser("new", help="Scaffold a new professional enterprise EG project")
     p_new.add_argument("name", help="Name of project to create")
 
-    p_fmt = sub.add_parser("format", help="Format and clean up Haven source file")
+    p_fmt = sub.add_parser("format", help="Format and clean up EG source file")
     p_fmt.add_argument("file", help="Path to .hvn file to format")
 
     sub.add_parser("info", help="Print system and runtime diagnostic report")
@@ -3325,7 +3325,7 @@ def main() -> int:
             compiled = transpile_haven(fh.read(), include_prelude=True)
         try:
             ast.parse(compiled)
-            print(f"\033[92m[OK]\033[0m {args.file} passed Haven v{HAVEN_VERSION} AST verification.")
+            print(f"\033[92m[OK]\033[0m {args.file} passed EG v{HAVEN_VERSION} AST verification.")
             return 0
         except SyntaxError as exc:
             print(format_haven_diagnostic(compiled, exc, args.file), file=sys.stderr)

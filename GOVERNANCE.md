@@ -1,7 +1,7 @@
 # Project Governance
 
-**Project:** Open Digital Continuity Standard (ODCS)  
-**Document ID:** ODCS-GOV-001  
+**Project:** Veyra Continuity Standard (VCS)  
+**Document ID:** VCS-GOV-001  
 **Version:** 0.1.0-draft  
 **Status:** Proposed  
 **License:** Apache License 2.0 applies as specified by the repository's licensing terms.
@@ -10,9 +10,9 @@
 
 ## 1. Purpose
 
-This document defines the proposed governance model for the Open Digital Continuity Standard (ODCS).
+This document defines the proposed governance model for the Veyra Continuity Standard (VCS).
 
-ODCS aims to establish an open, vendor-neutral technical specification for reliable digital experiences during intermittent, degraded, or unavailable network connectivity.
+VCS aims to establish an open, vendor-neutral technical specification for reliable digital experiences during intermittent, degraded, or unavailable network connectivity.
 
 The governance model is intended to ensure that the project develops transparently, evaluates technical proposals fairly, documents decisions, and remains open to participation from individuals and organizations.
 
@@ -20,7 +20,7 @@ This document describes a proposed governance framework. It does not establish a
 
 ## 2. Governance Principles
 
-ODCS governance follows these principles:
+VCS governance follows these principles:
 
 ### 2.1 Transparency
 
@@ -40,7 +40,7 @@ No participant should receive automatic preference solely because of employment,
 
 ### 2.4 Vendor neutrality
 
-ODCS SHOULD avoid requirements that unnecessarily favor a particular vendor, platform, cloud provider, programming language, or implementation.
+VCS SHOULD avoid requirements that unnecessarily favor a particular vendor, platform, cloud provider, programming language, or implementation.
 
 A vendor-specific feature MAY be discussed when it addresses a documented use case, but it must not be presented as universally applicable without technical justification.
 
@@ -122,7 +122,7 @@ Until a formal governance structure is adopted:
 5. Contributors may request reconsideration by presenting new evidence or a technically justified alternative.
 6. Changes to this governance document SHOULD themselves be submitted for public review.
 
-Initial administrative authority is a practical starting arrangement, not evidence that ODCS has been approved or recognized by an external standards organization.
+Initial administrative authority is a practical starting arrangement, not evidence that VCS has been approved or recognized by an external standards organization.
 
 ## 5. Decision-Making
 
@@ -168,7 +168,7 @@ If a formal vote is needed, the project must first define eligible voters, quoru
 
 ## 6. Specification Approval and Releases
 
-ODCS SHOULD distinguish between the following stages:
+VCS SHOULD distinguish between the following stages:
 
 | Stage | Meaning |
 |---|---|
@@ -274,18 +274,18 @@ Legitimate technical criticism and good-faith challenges to maintainers' decisio
 
 ## 13. External Standards and Relationships
 
-ODCS may study, reference, or build upon relevant existing specifications and industry practices.
+VCS may study, reference, or build upon relevant existing specifications and industry practices.
 
 The project SHOULD:
 
 - Identify relevant prior art.
 - Cite authoritative sources.
-- Explain how ODCS relates to existing standards.
+- Explain how VCS relates to existing standards.
 - Avoid claiming novelty without adequate research.
 - Avoid implying endorsement by referenced organizations.
 - Seek external review when appropriate.
 
-ODCS is an independent proposed project unless and until a formal relationship with an external organization is documented.
+VCS is an independent proposed project unless and until a formal relationship with an external organization is documented.
 
 ## 14. Governance Changes
 
@@ -320,7 +320,7 @@ These are proposed future activities, not claims that the milestones have alread
 
 ---
 
-**Document ID:** ODCS-GOV-001  
+**Document ID:** VCS-GOV-001  
 **Version:** 0.1.0-draft  
 **Status:** Proposed  
 **Last updated:** 2026-10-09  
