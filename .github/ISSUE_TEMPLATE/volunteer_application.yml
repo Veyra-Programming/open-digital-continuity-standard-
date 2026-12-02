@@ -1,0 +1,58 @@
+name: Volunteer Developer / Contributor Application
+description: Apply to join ODCS as a volunteer software developer or open-source contributor
+title: "[Volunteer]: <Your Name> — <Role>"
+labels: ["volunteer", "contributor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for applying to contribute to the **Open Digital Continuity Standard (ODCS)**!
+        Please fill out the details below. See `VOLUNTEERS.md` for role descriptions.
+  - type: input
+    id: full_name
+    attributes:
+      label: Full Name / Handle
+      placeholder: e.g. Alex Rivera (@alexdev)
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Preferred Volunteer Role
+      options:
+        - Backend & Continuity Systems Developer (Python / FastAPI)
+        - Frontend & Developer Portal Engineer (Next.js / TypeScript)
+        - SDK & Language Tooling Contributor (odcs-sdk / npm / Star / Haven)
+        - Telegram Bot & Automation Engineer
+        - Technical Writer / QA / Security Reviewer
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: Technical Skills & Experience
+      description: List languages, frameworks, or open-source projects you have worked on.
+      placeholder: Python, FastAPI, TypeScript, Next.js, PostgreSQL...
+    validations:
+      required: true
+  - type: input
+    id: availability
+    attributes:
+      label: Weekly Availability (Hours / Week)
+      placeholder: e.g. 5-10 hours/week
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: GitHub / Telegram / Website Link
+      placeholder: https://github.com/yourhandle
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Open-Source Agreement
+      options:
+        - label: I agree to follow CODE_OF_CONDUCT.md and contribute under the Apache-2.0 License.
+          required: true

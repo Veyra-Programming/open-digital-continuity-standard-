@@ -2,6 +2,9 @@
 
 Thank you for your interest in contributing to ODCS! As an open standard initiative, we welcome contributions across technical specifications, reference implementations, educational material, architecture reviews, and translation.
 
+> **Looking to join as a Volunteer Software Developer or Contributor?**  
+> Read [VOLUNTEERS.md](VOLUNTEERS.md) for open roles and apply via our [Volunteer Application Template](.github/ISSUE_TEMPLATE/volunteer_application.yml).
+
 ---
 
 ## 🏛️ How the Standard Evolves: The RFC Process
