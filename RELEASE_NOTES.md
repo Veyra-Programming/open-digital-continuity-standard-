@@ -1,4 +1,21 @@
-# 📜 ODCS Release Notes: Milestone 1 & ODCS-2.0.0 GA
+# 📜 ODCS Release Notes: v2.1.0 Developer Platform & ODCS-2.0.0 GA
+### ODCS Developer Platform 2.0 + Haven v4.0 + Python & npm SDKs
+**Release Version:** ODCS v2.1.0 (Platform 2.0 + Haven v4.0)  
+**Official Portal:** [https://odcs.in/](https://odcs.in/) · **API Server:** [https://server.odcs.in](https://server.odcs.in/healthz)  
+**Python SDK:** `pip install odcs-sdk` · **npm SDK:** `npm install @veyra-organization-/odcs-sdk`  
+**Volunteer Hiring:** [VOLUNTEERS.md](VOLUNTEERS.md)
+
+### Highlights (v2.1.0)
+- **Developer Platform 2.0 (`odcs.in`)**: Scoped `odcs_live_` / `odcs_test_` API keys (HMAC-SHA256 hashed), Application CRUD, Analytics, API Playground, Admin Console, Support Queue, 3-OS Package Vault, and Dedicated Mail Server IP UI.
+- **AES-256-GCM Continuity Encryption & Offline WAL**: Authenticated encryption (`/api/v1/continuity/encrypt`, `/decrypt`) and chained SHA-256 offline Write-Ahead Ledger (`/api/v1/continuity/offline/checkpoint`, `/verify`).
+- **Human-Governed AI Moderation**: Enforces human-only blocking decisions across all automated/AI moderation proposals (`/dev/governance`).
+- **Haven v4.0**: Design-by-Contract (`require`, `ensure`, `invariant`), deterministic state machines, reactive signals, circuit breakers, rolling-window anomaly detection, vector math, schema validation, and `MerkleStore`.
+- **Official Python & npm SDKs**: Zero-dependency `OdcsClient` in both Python (`odcs-sdk`) and TypeScript/ESM (`@veyra-organization-/odcs-sdk`).
+- **Telegram Bot (`odcs-assistant`)**: Concurrent updates, step-by-step `/register` form with dashboard sign-in token, `/login_token`, `/status`, `/releases`, `/curl`, `/seal`, `/donate` (Telegram Stars), `/mute` / `/lockchat`, and `/poster`.
+
+---
+
+## Milestone 1 & ODCS-2.0.0 GA
 ### The Sovereign Dual-Engine Release (Star Language v1.2.0 GA + Haven Language v2.0)
 **Release Version:** ODCS-2.0.0 General Availability (GA)  
 **Release Tag:** `v2.0.0-ga`  

@@ -17,9 +17,19 @@
 [![Status: Standard Track](https://img.shields.io/badge/Status-Standard_Track-10b981.svg?style=flat-square)](https://odcs.in)
 [![Offline-First](https://img.shields.io/badge/Architecture-Offline--First-orange.svg?style=flat-square)](docs/ARCHITECTURE.md)
 
-[Official Website (odcs.in)](https://odcs.in) • [Telegram Community](https://t.me/opendigitalcontinuity) • [ODC Model & ODA Algorithm](https://github.com/Veyra-Programming/odc-model-algorithm) • [Star Language Repo](https://github.com/Veyra-Programming/star-language) • [Haven Language Repo](https://github.com/Veyra-Programming/haven-Language-) • [Dual-Engine Repo](https://github.com/Veyra-Programming/star-haven) • [Website Repo](https://github.com/Veyra-Programming/odcs-website) • [Release Notes](RELEASE_NOTES.md) • [Full Star & Haven Reference](docs/STAR_HAVEN_FULL_REFERENCE.md) • [Specification](SPECIFICATION.md)
+[Official Website (odcs.in)](https://odcs.in) • [Developer Portal (odcs.in/dev)](https://odcs.in/dev) • [API Server (server.odcs.in)](https://server.odcs.in/api/docs) • [Volunteer Hiring (VOLUNTEERS.md)](VOLUNTEERS.md) • [Telegram Community](https://t.me/opendigitalcontinuity) • [Python SDK (odcs-sdk)](https://github.com/Veyra-Programming/odcs_sdk-python-) • [npm SDK (@veyra-organization-/odcs-sdk)](https://www.npmjs.com/package/@veyra-organization-/odcs-sdk) • [Release Notes](RELEASE_NOTES.md) • [Specification](SPECIFICATION.md)
 
 </div>
+
+---
+
+## 🚀 ODCS Developer Platform 2.0 & Ecosystem Update (v2.1.0)
+
+- **🌐 Production Developer Platform (`https://odcs.in` / `https://server.odcs.in`)**: Full-stack Next.js 15 App Router + FastAPI + PostgreSQL + Redis platform with scoped `odcs_live_` / `odcs_test_` API keys, AES-256-GCM continuity encryption, Offline WAL verification, interactive API Playground, Support Queue, and Mail UI.
+- **🛡️ Human-Governed AI Moderation**: Strict **Human Sovereignty Rule** — AI may score or flag signals, but **never autonomously decides whom to block** (`blocked_automatically = false`, human-only approval).
+- **🐍 Official Python SDK (`pip install odcs-sdk`)**: Zero-dependency `OdcsClient`, Haven v4.0 runtime, Star Language toolchain, and `odcs` CLI.
+- **📦 Official npm / TypeScript SDK (`npm install @veyra-organization-/odcs-sdk`)**: Zero-dependency ESM + TypeScript types, `OdcsClient`, `OfflineWalLedger`, `PNCounter`, and `odcs` CLI.
+- **🤝 Hiring Volunteer Developers & Contributors**: Open roles for Backend, Frontend, SDKs, Telegram Bot, and QA/Docs — see [VOLUNTEERS.md](VOLUNTEERS.md) and apply via our [Volunteer Application Form](.github/ISSUE_TEMPLATE/volunteer_application.yml).
 
 ---
 
